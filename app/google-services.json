@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "426604239810",
+    "project_id": "moneyleak-analise",
+    "storage_bucket": "moneyleak-analise.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426604239810:android:5a6555646cd2111901d45b",
+        "android_client_info": {
+          "package_name": "com.example.moneyleakai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "426604239810-kbgeqqe1o5n900ve37ui24d63b7pj8d9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.moneyleakai",
+            "certificate_hash": "7769b485bcd23f9895c40510a21f25d225e38369"
+          }
+        },
+        {
+          "client_id": "426604239810-lm8dbgqp9bie92onn95t0ss76geq7bpc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.moneyleakai",
+            "certificate_hash": "753d7a725fa8752982ce21a272f3cbca273a2ceb"
+          }
+        },
+        {
+          "client_id": "426604239810-aiknhr529cn2aofrajat9i2fbnsb5l24.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL_r0iiOylr2453CmniUtm9Zo9obOtmj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "426604239810-aiknhr529cn2aofrajat9i2fbnsb5l24.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

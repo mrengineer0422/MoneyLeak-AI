@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Android notification icons are rendered from the alpha channel only (tinted by the OS),
+         so a solid single-color "drop" silhouette matching the launcher glyph is all that's needed. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,3 C9.5,6.5 7,9.5 7,13 C7,16.6 9.5,19.3 12,19.3 C14.5,19.3 17,16.6 17,13 C17,9.5 14.5,6.5 12,3 Z" />
+</vector>

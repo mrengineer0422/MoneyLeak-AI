@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      System bar colors/contrast are handled at runtime by enableEdgeToEdge() (MainActivity) +
+      MoneyLeakTheme, so this style only needs to declare the window base and let content
+      draw edge-to-edge behind transparent system bars.
+    -->
+    <style name="Theme.MoneyLeakAI" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

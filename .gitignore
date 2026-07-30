@@ -1,0 +1,14 @@
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+local.properties
+*.apk
+*.aab
+
+# Release signing secrets - never commit
+keystore.properties
+*.keystore
+*.jks
+release-keystore/

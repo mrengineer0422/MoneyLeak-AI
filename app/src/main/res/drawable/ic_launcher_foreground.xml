@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- "Leak drop" glyph, on-brand with the MoneyLeak AI name. Kept inside the ~66dp
+         adaptive-icon safe zone so it isn't clipped by circle/squircle/rounded-square masks. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 C44,40 34,52 34,66 C34,77.9 42.95,87 54,87 C65.05,87 74,77.9 74,66 C74,52 64,40 54,24 Z" />
+</vector>
